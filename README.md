@@ -26,7 +26,7 @@
 The app is fully deployed:
 
 - **Frontend:** [https://archguide-ashy.vercel.app](https://archguide-ashy.vercel.app)
-- **Backend:** [https://archguide-backend-production.up.railway.app](https://archguide-backend-production.up.railway.app)
+- **Backend:** [https://ai-architecture-decision-tool-v2-production.up.railway.app](ai-architecture-decision-tool-v2-production.up.railway.app)
 - **API Docs:** [https://archguide-backend-production.up.railway.app/docs](https://archguide-backend-production.up.railway.app/docs)
 
 ---
